@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "200 Level 1st Semester - Nursing Exam Prep Dashboard",
+  "short_name": "Nursing200",
+  "description": "Offline-ready 800-MCQ nursing exam preparation dashboard across 8 core biomedical courses.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0F2A44",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "200 Level 1st Semester - Nursing Exam Prep Dashboard",
+  "description": "Offline-ready 800-MCQ study dashboard for 200-level nursing students across 8 core biomedical courses with Practice Mode, Exam Mode, Weak Topics tracking, YouTube guides, and a 4-week study plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
